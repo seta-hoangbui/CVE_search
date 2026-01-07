@@ -1,0 +1,452 @@
+[
+  {
+    "cve_id": "CVE-2024-35273",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.4.0,<=7.4.2",
+    "cvss_v3": 7.2,
+    "published_date": "2025-01-14",
+    "description": "A out-of-bounds write in Fortinet FortiManager version 7.4.0 through 7.4.2, FortiAnalyzer version 7.4.0 through 7.4.2 allows attacker to escalation of privilege via specially crafted http requests."
+  },
+  {
+    "cve_id": "CVE-2024-27778",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=4.4.0,<=4.4.4",
+    "cvss_v3": 8.8,
+    "published_date": "2025-01-14",
+    "description": "An improper neutralization of special elements used in an OS Command vulnerability [CWE-78] in Fortinet FortiSandbox version 4.4.0 through 4.4.4, 4.2.0 through 4.2.6 and below 4.0.4 allows an authenticated attacker with at least read-only permission to execute unauthorized commands via crafted requests."
+  },
+  {
+    "cve_id": "CVE-2024-35277",
+    "vendor": "fortinet",
+    "product": "FortiPortal",
+    "version": ">=6.0.0,<=6.0.15",
+    "cvss_v3": 8.6,
+    "published_date": "2025-01-14",
+    "description": "A missing authentication for critical function in Fortinet FortiPortal version 6.0.0 through 6.0.15, FortiManager version 7.4.0 through 7.4.2, 7.2.0 through 7.2.5, 7.0.0 through 7.0.12, 6.4.0 through 6.4.14 allows attacker to access to the configuration of the managed devices by sending specifically crafted packets"
+  },
+  {
+    "cve_id": "CVE-2024-36512",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-01-14",
+    "description": "An improper limitation of a pathname to a restricted directory ('path traversal') in Fortinet FortiManager, FortiAnalyzer 7.4.0 through 7.4.3 and 7.2.0 through 7.2.5 and 7.0.2 through 7.0.12 and 6.2.10 through 6.2.13 allows attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests."
+  },
+  {
+    "cve_id": "CVE-2024-46667",
+    "vendor": "fortinet",
+    "product": "FortiSIEM",
+    "version": "unknown",
+    "cvss_v3": 7.5,
+    "published_date": "2025-01-14",
+    "description": "A allocation of resources without limits or throttling in Fortinet FortiSIEM 5.3 all versions, 5.4 all versions, 6.x all versions, 7.0 all versions, and 7.1.0 through 7.1.5 may allow an attacker to deny valid TLS traffic via consuming all allotted connections."
+  },
+  {
+    "cve_id": "CVE-2024-47571",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": "unknown",
+    "cvss_v3": 8.1,
+    "published_date": "2025-01-14",
+    "description": "An operation on a resource after expiration or release in Fortinet FortiManager 6.4.12 through 7.4.0 allows an attacker to gain improper access to FortiGate via valid credentials."
+  },
+  {
+    "cve_id": "CVE-2024-47572",
+    "vendor": "fortinet",
+    "product": "FortiSOAR",
+    "version": "unknown",
+    "cvss_v3": 9,
+    "published_date": "2025-01-14",
+    "description": "An improper neutralization of formula elements in a csv file in Fortinet FortiSOAR 7.2.1 through 7.4.1 allows attacker to execute unauthorized code or commands via manipulating csv file"
+  },
+  {
+    "cve_id": "CVE-2024-50566",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss_v3": 7.2,
+    "published_date": "2025-01-14",
+    "description": "A improper neutralization of special elements used in an os command ('os command injection') in Fortinet FortiManager versions 7.6.0 through 7.6.1, versions 7.4.5 through 7.4.0, and versions 7.2.1 through 7.2.8, FortiManager Cloud versions 7.6.0 through 7.6.1, versions 7.4.0 through 7.4.4, and versions 7.2.2 through 7.2.7 may allow an authenticated remote attacker to execute unauthorized code via FGFM crafted requests."
+  },
+  {
+    "cve_id": "CVE-2024-48886",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.4.0,<=7.4.4",
+    "cvss_v3": 9,
+    "published_date": "2025-01-14",
+    "description": "A weak authentication in Fortinet FortiOS versions 7.4.0 through 7.4.4, 7.2.0 through 7.2.8, 7.0.0 through 7.0.15, 6.4.0 through 6.4.15, FortiProxy versions 7.4.0 through 7.4.4, 7.2.0 through 7.2.10, 7.0.0 through 7.0.17, 2.0.0 through 2.0.14, FortiManager versions 7.6.0 through 7.6.1, 7.4.1 through 7.4.3, FortiManager Cloud versions 7.4.1 through 7.4.3, FortiAnalyzer Cloud versions 7.4.1 through 7.4.3 allows attacker to execute unauthorized code or commands via a brute-force attack."
+  },
+  {
+    "cve_id": "CVE-2024-48884",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss_v3": 7.5,
+    "published_date": "2025-01-14",
+    "description": "A improper limitation of a pathname to a restricted directory ('path traversal') in Fortinet FortiManager versions 7.6.0 through 7.6.1, 7.4.1 through 7.4.3, FortiOS versions 7.6.0, 7.4.0 through 7.4.4, 7.2.5 through 7.2.9, 7.0.0 through 7.0.15, 6.4.0 through 6.4.15, FortiProxy 7.4.0 through 7.4.5, 7.2.0 through 7.2.11, 7.0.0 through 7.0.18, 2.0.0 through 2.0.14, 1.2.0 through 1.2.13, 1.1.0 through 1.1.6, 1.0.0 through 1.0.7, FortiManager Cloud versions 7.4.1 through 7.4.3 may allow a remote authenticated attacker with access to the security fabric interface and port to write arbitrary files or a remote unauthenticated attacker to delete an arbitrary folder"
+  },
+  {
+    "cve_id": "CVE-2024-45331",
+    "vendor": "fortinet",
+    "product": "FortiAnalyzer",
+    "version": ">=7.4.0,<=7.4.3",
+    "cvss_v3": 7.3,
+    "published_date": "2025-01-16",
+    "description": "A incorrect privilege assignment in Fortinet FortiAnalyzer versions 7.4.0 through 7.4.3, 7.2.0 through 7.2.5, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15, FortiManager versions 7.4.0 through 7.4.2, 7.2.0 through 7.2.5, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15, FortiAnalyzer Cloud versions 7.4.1 through 7.4.2, 7.2.1 through 7.2.6, 7.0.1 through 7.0.13, 6.4.1 through 6.4.7 allows attacker to escalate privilege via specific shell commands"
+  },
+  {
+    "cve_id": "CVE-2024-50563",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss_v3": 7.3,
+    "published_date": "2025-01-16",
+    "description": "A weak authentication in Fortinet FortiManager Cloud, FortiAnalyzer versions 7.6.0 through 7.6.1, 7.4.1 through 7.4.3, FortiAnalyzer Cloud versions 7.4.1 through 7.4.3, FortiManager versions 7.6.0 through 7.6.1, 7.4.1 through 7.4.3, FortiManager Cloud versions 7.4.1 through 7.4.3 allows attacker to execute unauthorized code or commands via a brute-force attack."
+  },
+  {
+    "cve_id": "CVE-2024-35279",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.2.4,<=7.2.8",
+    "cvss_v3": 8.1,
+    "published_date": "2025-02-11",
+    "description": "A stack-based buffer overflow [CWE-121] vulnerability in Fortinet FortiOS version 7.2.4 through 7.2.8 and version 7.4.0 through 7.4.4 allows a remote unauthenticated attacker to execute arbitrary code or commands via crafted UDP packets through the CAPWAP control, provided the attacker were able to evade FortiOS stack protections and provided the fabric service is running on the exposed interface."
+  },
+  {
+    "cve_id": "CVE-2024-50567",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-02-11",
+    "description": "An improper neutralization of special elements used in an os command ('os command injection') in Fortinet FortiWeb 7.4.0 through 7.6.0 allows attacker to execute unauthorized code or commands via crafted input."
+  },
+  {
+    "cve_id": "CVE-2024-40591",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "<=7.0.15",
+    "cvss_v3": 8.8,
+    "published_date": "2025-02-11",
+    "description": "An incorrect privilege assignment vulnerability [CWE-266] in Fortinet FortiOS version 7.6.0, 7.4.0 through 7.4.4, 7.2.0 through 7.2.9 and before 7.0.15 allows an authenticated admin whose access profile has the Security Fabric permission to escalate their privileges to super-admin by connecting the targetted FortiGate to a malicious upstream FortiGate they control."
+  },
+  {
+    "cve_id": "CVE-2024-27781",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=4.4.0,<=4.4.4",
+    "cvss_v3": 7.1,
+    "published_date": "2025-02-11",
+    "description": "An improper neutralization of input during web page generation ('cross-site scripting') in Fortinet FortiSandbox at least versions 4.4.0 through 4.4.4 and 4.2.0 through 4.2.6 and 4.0.0 through 4.0.4 and 3.2.0 through 3.2.4 and 3.1.0 through 3.1.5 and 3.0.0 through 3.0.7 allows an authenticated attacker to execute unauthorized code or commands via crafted HTTP requests."
+  },
+  {
+    "cve_id": "CVE-2024-40584",
+    "vendor": "fortinet",
+    "product": "FortiAnalyzer",
+    "version": ">=7.4.0,<=7.4.3",
+    "cvss_v3": 7.2,
+    "published_date": "2025-02-11",
+    "description": "An improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerability [CWE-78] in Fortinet FortiAnalyzer version 7.4.0 through 7.4.3, 7.2.0 through 7.2.5, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15 and 6.2.2 through 6.2.13, Fortinet FortiManager version 7.4.0 through 7.4.3, 7.2.0 through 7.2.5, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15 and 6.2.2 through 6.2.13, Fortinet FortiAnalyzer BigData version 7.4.0, 7.2.0 through 7.2.7, 7.0.1 through 7.0.6, 6.4.5 through 6.4.7 and 6.2.5, Fortinet FortiAnalyzer Cloud version 7.4.1 through 7.4.3, 7.2.1 through 7.2.5, 7.0.1 through 7.0.13 and 6.4.1 through 6.4.7 and Fortinet FortiManager Cloud version 7.4.1 through 7.4.3, 7.2.1 through 7.2.5, 7.0.1 through 7.0.13 and 6.4.1 through 6.4.7 GUI allows an authenticated privileged attacker to execute unauthorized code or commands via crafted HTTPS or HTTP requests."
+  },
+  {
+    "cve_id": "CVE-2024-55590",
+    "vendor": "fortinet",
+    "product": "FortiIsolator",
+    "version": ">=2.4.0,<=2.4.5",
+    "cvss_v3": 8.8,
+    "published_date": "2025-03-11",
+    "description": "Multiple improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerabilities [CWE-78] in Fortinet FortiIsolator version 2.4.0 through 2.4.5 allows an authenticated attacker with at least read-only admin permission and CLI access to execute unauthorized code via specifically crafted CLI commands."
+  },
+  {
+    "cve_id": "CVE-2024-52961",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": "<=4.0.5",
+    "cvss_v3": 8.8,
+    "published_date": "2025-03-11",
+    "description": "An improper neutralization of special elements used in an OS Command vulnerability [CWE-78] in Fortinet FortiSandbox version 5.0.0, 4.4.0 through 4.4.7, 4.2.0 through 4.2.7 and before 4.0.5 allows an authenticated attacker with at least read-only permission to execute unauthorized commands via crafted requests."
+  },
+  {
+    "cve_id": "CVE-2024-46662",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.4.1,<=7.4.3",
+    "cvss_v3": 8.8,
+    "published_date": "2025-03-14",
+    "description": "A improper neutralization of special elements used in a command ('command injection') in Fortinet FortiManager versions 7.4.1 through 7.4.3, FortiManager Cloud versions 7.4.1 through 7.4.3 allows attacker to escalation of privilege via specifically crafted packets"
+  },
+  {
+    "cve_id": "CVE-2024-26013",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.4.0,<=7.4.4",
+    "cvss_v3": 7.5,
+    "published_date": "2025-04-08",
+    "description": "A improper restriction of communication channel to intended endpoints vulnerability [CWE-923] in Fortinet FortiOS version 7.4.0 through 7.4.4, 7.2.0 through 7.2.8, 7.0.0 through 7.0.15, 6.4.0 through 6.4.15 and before 6.2.16, Fortinet FortiProxy version 7.4.0 through 7.4.2, 7.2.0 through 7.2.9 and before 7.0.15, Fortinet FortiManager version 7.4.0 through 7.4.2, 7.2.0 through 7.2.4, 7.0.0 through 7.0.11, 6.4.0 through 6.4.14 and before 6.2.13, Fortinet FortiAnalyzer version 7.4.0 through 7.4.2, 7.2.0 through 7.2.4, 7.0.0 through 7.0.11, 6.4.0 through 6.4.14 and before 6.2.13, Fortinet FortiVoice version 7.0.0 through 7.0.2 before 6.4.8 and Fortinet FortiWeb before 7.4.2 may allow an unauthenticated attacker in a man-in-the-middle position to impersonate the management device (FortiCloud server or/and in certain conditions, FortiManager), via intercepting the FGFM authentication request between the management device and the managed device"
+  },
+  {
+    "cve_id": "CVE-2024-48887",
+    "vendor": "fortinet",
+    "product": "FortiSwitch",
+    "version": "unknown",
+    "cvss_v3": 9.8,
+    "published_date": "2025-04-08",
+    "description": "A  unverified password change vulnerability in Fortinet FortiSwitch GUI may allow a remote unauthenticated attacker to change admin passwords via a specially crafted request"
+  },
+  {
+    "cve_id": "CVE-2024-54024",
+    "vendor": "fortinet",
+    "product": "FortiIsolator",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-04-08",
+    "description": "An improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerability [CWE-78] in Fortinet FortiIsolator before version 2.4.6 allows a privileged attacker with super-admin profile and CLI access to execute unauthorized code via specifically crafted HTTP requests."
+  },
+  {
+    "cve_id": "CVE-2024-52965",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss_v3": 7.2,
+    "published_date": "2025-07-08",
+    "description": "A missing critical step in authentication vulnerability [CWE-304] in Fortinet FortiOS version 7.6.0 through 7.6.1, 7.4.0 through 7.4.5, 7.2.0 through 7.2.10, and before 7.0.16 & FortiProxy version 7.6.0 through 7.6.1, 7.4.0 through 7.4.8, 7.2.0 through 7.2.13 and before 7.0.20 allows an API-user using api-key + PKI user certificate authentication to login even if the certificate is invalid."
+  },
+  {
+    "cve_id": "CVE-2024-26009",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=6.4.0,<=6.4.15",
+    "cvss_v3": 8.1,
+    "published_date": "2025-08-12",
+    "description": "An authentication bypass using an alternate path or channel [CWE-288] vulnerability in Fortinet FortiOS version 6.4.0 through 6.4.15\tand before 6.2.16, FortiProxy version 7.4.0 through 7.4.2, 7.2.0 through 7.2.8 and before 7.0.15 & FortiPAM before version 1.2.0 allows an unauthenticated attacker to seize control of a managed device via crafted FGFM requests, if the device is managed by a FortiManager, and if the attacker knows that FortiManager's serial number."
+  },
+  {
+    "cve_id": "CVE-2024-50571",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-10-14",
+    "description": "A heap-based buffer overflow in Fortinet FortiOS 7.6.0 through 7.6.1, 7.4.0 through 7.4.5, 7.2.0 through 7.2.10, 7.0.0 through 7.0.16, 6.4.0 through 6.4.15, 6.2.0 through 6.2.17, FortiManager Cloud 7.6.2, 7.4.1 through 7.4.5, 7.2.1 through 7.2.8, 7.0.1 through 7.0.13, 6.4.1 through 6.4.7, FortiAnalyzer Cloud 7.4.1 through 7.4.5, 7.2.1 through 7.2.8, 7.0.1 through 7.0.13, 6.4.1 through 6.4.7, FortiProxy 7.6.0, 7.4.0 through 7.4.6, 7.2.0 through 7.2.12, 7.0.0 through 7.0.19, 2.0.0 through 2.0.14, 1.2.0 through 1.2.13, 1.1.0 through 1.1.6, 1.0.0 through 1.0.7, FortiAnalyzer 7.6.0 through 7.6.2, 7.4.0 through 7.4.5, 7.2.0 through 7.2.8, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15, 6.2.0 through 6.2.13, 6.0.0 through 6.0.12, FortiManager 7.6.0 through 7.6.1, 7.4.0 through 7.4.5, 7.2.0 through 7.2.9, 7.0.0 through 7.0.13, 6.4.0 through 6.4.15, 6.2.0 through 6.2.13, 6.0.0 through 6.0.12 allows attacker to execute unauthorized code or commands via specifically crafted requests."
+  },
+  {
+    "cve_id": "CVE-2025-32756",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": ">=7.2.0,<=7.2.3",
+    "cvss_v3": 9.8,
+    "published_date": "2025-05-13",
+    "description": "A stack-based buffer overflow vulnerability [CWE-121] in Fortinet FortiVoice versions 7.2.0, 7.0.0 through 7.0.6, 6.4.0 through 6.4.10, FortiRecorder versions 7.2.0 through 7.2.3, 7.0.0 through 7.0.5, 6.4.0 through 6.4.5, FortiMail versions 7.6.0 through 7.6.2, 7.4.0 through 7.4.4, 7.2.0 through 7.2.7, 7.0.0 through 7.0.8, FortiNDR versions 7.6.0, 7.4.0 through 7.4.7, 7.2.0 through 7.2.4, 7.0.0 through 7.0.6, FortiCamera versions 2.1.0 through 2.1.3, 2.0 all versions, 1.1 all versions, allows a remote unauthenticated attacker to execute arbitrary code or commands via sending HTTP requests with specially crafted hash cookie."
+  },
+  {
+    "cve_id": "CVE-2025-22252",
+    "vendor": "fortinet",
+    "product": "FortiProxy",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss_v3": 9.8,
+    "published_date": "2025-05-28",
+    "description": "A missing authentication for critical function in Fortinet FortiProxy versions 7.6.0 through 7.6.1, FortiSwitchManager version 7.2.5, and FortiOS versions 7.4.4 through 7.4.6 and version 7.6.0 may allow an attacker with knowledge of an existing admin account to access the device as a valid admin via an authentication bypass."
+  },
+  {
+    "cve_id": "CVE-2025-25257",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": ">=7.6.0,<=7.6.3",
+    "cvss_v3": 9.8,
+    "published_date": "2025-07-17",
+    "description": "An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability [CWE-89] in Fortinet FortiWeb version 7.6.0 through 7.6.3, 7.4.0 through 7.4.7, 7.2.0 through 7.2.10 and below 7.0.10 allows an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests."
+  },
+  {
+    "cve_id": "CVE-2025-25256",
+    "vendor": "fortinet",
+    "product": "FortiSIEM",
+    "version": ">=7.3.0,<=7.3.1",
+    "cvss_v3": 9.8,
+    "published_date": "2025-08-12",
+    "description": "An improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerability [CWE-78] in Fortinet FortiSIEM version 7.3.0 through 7.3.1, 7.2.0 through 7.2.5, 7.1.0 through 7.1.7, 7.0.0 through 7.0.3 and before 6.7.9 allows an unauthenticated attacker to execute unauthorized code or commands via crafted CLI requests."
+  },
+  {
+    "cve_id": "CVE-2025-49813",
+    "vendor": "fortinet",
+    "product": "FortiADC",
+    "version": "<=7.1.1",
+    "cvss_v3": 7.2,
+    "published_date": "2025-08-12",
+    "description": "An improper neutralization of special elements used in an OS Command (\"OS Command Injection\") vulnerability [CWE-78] in Fortinet FortiADC version 7.2.0 and before 7.1.1 allows a remote and authenticated attacker with low privilege to execute unauthorized code via specifically crafted HTTP parameters."
+  },
+  {
+    "cve_id": "CVE-2025-52970",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 8.1,
+    "published_date": "2025-08-12",
+    "description": "A improper handling of parameters in Fortinet FortiWeb versions 7.6.3 and below, versions 7.4.7 and below, versions 7.2.10 and below, and 7.0.10 and below may allow an unauthenticated remote attacker with non-public information pertaining to the device and targeted user to gain admin privileges on the device via a specially crafted request."
+  },
+  {
+    "cve_id": "CVE-2025-47856",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "<=6.4.10",
+    "cvss_v3": 7.2,
+    "published_date": "2025-10-14",
+    "description": "Two improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerabilities [CWE-78] in Fortinet FortiVoice version 7.2.0, 7.0.0 through 7.0.6 and before 6.4.10 allows a privileged attacker to execute arbitrary code or commands via crafted HTTP/HTTPS or CLI requests."
+  },
+  {
+    "cve_id": "CVE-2025-49201",
+    "vendor": "fortinet",
+    "product": "FortiPAM",
+    "version": "unknown",
+    "cvss_v3": 8.1,
+    "published_date": "2025-10-14",
+    "description": "A weak authentication in Fortinet FortiPAM 1.5.0, 1.4.0 through 1.4.2, 1.3.0 through 1.3.1, 1.2.0, 1.1.0 through 1.1.2, 1.0.0 through 1.0.3, FortiSwitchManager 7.2.0 through 7.2.4 allows attacker to execute unauthorized code or commands via specially crafted http requests"
+  },
+  {
+    "cve_id": "CVE-2025-54658",
+    "vendor": "fortinet",
+    "product": "FortiDLP",
+    "version": "unknown",
+    "cvss_v3": 7.8,
+    "published_date": "2025-10-16",
+    "description": "An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability [CWE-22] in Fortinet FortiDLP Agent's Outlookproxy plugin for MacOS 11.5.1 and 11.4.2 through 11.4.6 and 11.3.2 through 11.3.4 and 11.2.0 through 11.2.3 and 11.1.1 through 11.1.2 and 11.0.1 and 10.5.1 and 10.4.0, and 10.3.1 may allow an authenticated attacker to escalate their privilege to Root via sending a crafted request to a local listening port."
+  },
+  {
+    "cve_id": "CVE-2025-64446",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 9.8,
+    "published_date": "2025-11-14",
+    "description": "A relative path traversal vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9, FortiWeb 7.2.0 through 7.2.11, FortiWeb 7.0.0 through 7.0.11 may allow an attacker to execute administrative commands on the system via crafted HTTP or HTTPS requests."
+  },
+  {
+    "cve_id": "CVE-2025-46373",
+    "vendor": "fortinet",
+    "product": "FortiClientWindows",
+    "version": "unknown",
+    "cvss_v3": 7.8,
+    "published_date": "2025-11-18",
+    "description": "A Heap-based Buffer Overflow vulnerability [CWE-122] vulnerability in Fortinet FortiClientWindows 7.4.0 through 7.4.3, FortiClientWindows 7.2.0 through 7.2.8 may allow an authenticated local IPSec user to execute arbitrary code or commands via \"fortips_74.sys\". The attacker would need to bypass the  Windows heap integrity protections"
+  },
+  {
+    "cve_id": "CVE-2025-47761",
+    "vendor": "fortinet",
+    "product": "FortiClientWindows",
+    "version": "unknown",
+    "cvss_v3": 7.8,
+    "published_date": "2025-11-18",
+    "description": "An Exposed IOCTL with Insufficient Access Control vulnerability [CWE-782] vulnerability in Fortinet FortiClientWindows 7.4.0 through 7.4.3, FortiClientWindows 7.2.0 through 7.2.9 may allow an authenticated local user to execute unauthorized code via fortips driver.  Success of the attack would require bypassing the Windows memory protections such as Heap integrity and HSP. In addition, it requires a valid and running VPN IPSec connection."
+  },
+  {
+    "cve_id": "CVE-2025-53843",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss_v3": 7.5,
+    "published_date": "2025-11-18",
+    "description": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions allows attacker to execute unauthorized code or commands via specially crafted packets"
+  },
+  {
+    "cve_id": "CVE-2025-58034",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-11-18",
+    "description": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.5, FortiWeb 7.4.0 through 7.4.10, FortiWeb 7.2.0 through 7.2.11, FortiWeb 7.0.0 through 7.0.11 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands."
+  },
+  {
+    "cve_id": "CVE-2025-58413",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss_v3": 7.5,
+    "published_date": "2025-11-18",
+    "description": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiOS 6.2 all versions, FortiOS 6.0 all versions, FortiSASE 25.3.b allows attacker to execute unauthorized code or commands via specially crafted packets"
+  },
+  {
+    "cve_id": "CVE-2025-58692",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss_v3": 8.8,
+    "published_date": "2025-11-18",
+    "description": "An improper neutralization of special elements used in an SQL Command (\"SQL Injection\") vulnerability [CWE-89] in Fortinet FortiVoice 7.2.0 through 7.2.2, FortiVoice 7.0.0 through 7.0.7 allows an authenticated attacker to execute unauthorized code or commands via specifically crafted HTTP or HTTPS requests."
+  },
+  {
+    "cve_id": "CVE-2025-53949",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-12-09",
+    "description": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSandbox 5.0.0 through 5.0.2, FortiSandbox 4.4.0 through 4.4.7, FortiSandbox 4.2 all versions, FortiSandbox 4.0 all versions may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests."
+  },
+  {
+    "cve_id": "CVE-2025-53679",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=5.0.0,<=5.0.2",
+    "cvss_v3": 7.2,
+    "published_date": "2025-12-09",
+    "description": "An improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerability [CWE-78] in Fortinet FortiSandbox version 5.0.0 through 5.0.2 and before 4.4.7 GUI allows a remote privileged attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests."
+  },
+  {
+    "cve_id": "CVE-2025-59719",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 9.8,
+    "published_date": "2025-12-09",
+    "description": "An improper verification of cryptographic signature vulnerability in Fortinet FortiWeb 8.0.0, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9 may allow an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML response message."
+  },
+  {
+    "cve_id": "CVE-2025-60024",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss_v3": 8.8,
+    "published_date": "2025-12-09",
+    "description": "Multiple Improper Limitations of a Pathname to a Restricted Directory ('Path Traversal') vulnerabilities [CWE-22] vulnerability in Fortinet FortiVoice 7.2.0 through 7.2.2, FortiVoice 7.0.0 through 7.0.7 may allow a privileged authenticated attacker to write arbitrary files via specifically HTTP or HTTPS commands"
+  },
+  {
+    "cve_id": "CVE-2025-59718",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss_v3": 9.8,
+    "published_date": "2025-12-09",
+    "description": "A improper verification of cryptographic signature vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2.0 through 7.2.11, FortiOS 7.0.0 through 7.0.17, FortiProxy 7.6.0 through 7.6.3, FortiProxy 7.4.0 through 7.4.10, FortiProxy 7.2.0 through 7.2.14, FortiProxy 7.0.0 through 7.0.21, FortiSwitchManager 7.2.0 through 7.2.6, FortiSwitchManager 7.0.0 through 7.0.5 allows an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML response message."
+  },
+  {
+    "cve_id": "CVE-2025-64447",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss_v3": 8.1,
+    "published_date": "2025-12-09",
+    "description": "A reliance on cookies without validation and integrity checking vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.5, FortiWeb 7.4.0 through 7.4.10, FortiWeb 7.2.0 through 7.2.11, FortiWeb 7.0.0 through 7.0.11 may allow an unauthenticated attacker to execute arbitrary operations on the system via crafted HTTP or HTTPS request via forged cookies, requiring prior knowledge of the FortiWeb serial number."
+  },
+  {
+    "cve_id": "CVE-2025-64153",
+    "vendor": "fortinet",
+    "product": "FortiExtender",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-12-09",
+    "description": "A improper neutralization of special elements used in an os command ('os command injection') in Fortinet FortiExtender 7.6.0 through 7.6.3, FortiExtender 7.4.0 through 7.4.7, FortiExtender 7.2 all versions, FortiExtender 7.0 all versions may allow an authenticated attacker to execute unauthorized code or commands via a specific HTTP request."
+  },
+  {
+    "cve_id": "CVE-2025-64156",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss_v3": 7.2,
+    "published_date": "2025-12-09",
+    "description": "An improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiVoice 7.2.0 through 7.2.2, FortiVoice 7.0.0 through 7.0.7, FortiVoice 6.4 all versions, FortiVoice 6.0 all versions may allow an authenticated privileged attacker to execute unauthorized code or commands via crafted requests"
+  }
+]

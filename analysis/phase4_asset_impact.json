@@ -1,0 +1,158 @@
+{
+  "web-01": [
+    {
+      "cve": "CVE-2025-1097",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2024-13869",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2024-33452",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-1098",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-1974",
+      "risk": "CRITICAL",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-24514",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-2787",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-46728",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-46727",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-30207",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-47947",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-48866",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-5961",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-6213",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-58048",
+      "risk": "CRITICAL",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-59951",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-61771",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-61772",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-61919",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-13516",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-66570",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-67731",
+      "risk": "LOW",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-14727",
+      "risk": "HIGH",
+      "software": "nginx 1.18.0"
+    },
+    {
+      "cve": "CVE-2025-34203",
+      "risk": "CRITICAL",
+      "software": "openssl 1.1.1"
+    }
+  ],
+  "fw-01": [
+    {
+      "cve": "CVE-2024-50571",
+      "risk": "HIGH",
+      "software": "fortinet fortios 7.2.4"
+    },
+    {
+      "cve": "CVE-2025-53843",
+      "risk": "HIGH",
+      "software": "fortinet fortios 7.2.4"
+    },
+    {
+      "cve": "CVE-2025-58413",
+      "risk": "HIGH",
+      "software": "fortinet fortios 7.2.4"
+    },
+    {
+      "cve": "CVE-2025-59718",
+      "risk": "CRITICAL",
+      "software": "fortinet fortios 7.2.4"
+    }
+  ],
+  "router-01": [
+    {
+      "cve": "CVE-2024-54780",
+      "risk": "HIGH",
+      "software": "pfsense 2.7.2"
+    },
+    {
+      "cve": "CVE-2025-12490",
+      "risk": "LOW",
+      "software": "pfsense 2.7.2"
+    }
+  ]
+}

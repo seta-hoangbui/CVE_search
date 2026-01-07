@@ -1,0 +1,713 @@
+[
+  {
+    "cve": "CVE-2024-4577",
+    "vendor": "apache",
+    "product": "apache",
+    "version": "<=8.1.29",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-1097",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-13869",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-33452",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.7,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-1098",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-1974",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-24514",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-2787",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-46728",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-46727",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-30207",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-47947",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-48866",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-50202",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "<=6.6.10",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-5961",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-6213",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-58048",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 9.9,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-58362",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": ">=4.8.0,<=4.9.5",
+    "cvss": 7.5,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-34203",
+    "vendor": "openssl",
+    "product": "openssl",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-59951",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 9.1,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-61771",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-61772",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-61919",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-13516",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.1,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-66570",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 10,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-67731",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 0.0,
+    "exploit": "yes",
+    "risk": "LOW"
+  },
+  {
+    "cve": "CVE-2025-14727",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "unknown",
+    "cvss": 8.3,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-35273",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.4.0,<=7.4.2",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-27778",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=4.4.0,<=4.4.4",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-35277",
+    "vendor": "fortinet",
+    "product": "FortiPortal",
+    "version": ">=6.0.0,<=6.0.15",
+    "cvss": 8.6,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-36512",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-46667",
+    "vendor": "fortinet",
+    "product": "FortiSIEM",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-47571",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": "unknown",
+    "cvss": 8.1,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-47572",
+    "vendor": "fortinet",
+    "product": "FortiSOAR",
+    "version": "unknown",
+    "cvss": 9,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-50566",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-48886",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.4.0,<=7.4.4",
+    "cvss": 9,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2024-48884",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-45331",
+    "vendor": "fortinet",
+    "product": "FortiAnalyzer",
+    "version": ">=7.4.0,<=7.4.3",
+    "cvss": 7.3,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-50563",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss": 7.3,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-35279",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.2.4,<=7.2.8",
+    "cvss": 8.1,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-50567",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-40591",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "<=7.0.15",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-27781",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=4.4.0,<=4.4.4",
+    "cvss": 7.1,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-40584",
+    "vendor": "fortinet",
+    "product": "FortiAnalyzer",
+    "version": ">=7.4.0,<=7.4.3",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-55590",
+    "vendor": "fortinet",
+    "product": "FortiIsolator",
+    "version": ">=2.4.0,<=2.4.5",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-52961",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": "<=4.0.5",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-46662",
+    "vendor": "fortinet",
+    "product": "FortiManager",
+    "version": ">=7.4.1,<=7.4.3",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-26013",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.4.0,<=7.4.4",
+    "cvss": 7.5,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-48887",
+    "vendor": "fortinet",
+    "product": "FortiSwitch",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2024-54024",
+    "vendor": "fortinet",
+    "product": "FortiIsolator",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-52965",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-26009",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": ">=6.4.0,<=6.4.15",
+    "cvss": 8.1,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-50571",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-32756",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": ">=7.2.0,<=7.2.3",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-22252",
+    "vendor": "fortinet",
+    "product": "FortiProxy",
+    "version": ">=7.6.0,<=7.6.1",
+    "cvss": 9.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-25257",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": ">=7.6.0,<=7.6.3",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-25256",
+    "vendor": "fortinet",
+    "product": "FortiSIEM",
+    "version": ">=7.3.0,<=7.3.1",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-49813",
+    "vendor": "fortinet",
+    "product": "FortiADC",
+    "version": "<=7.1.1",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-52970",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 8.1,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-47856",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "<=6.4.10",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-49201",
+    "vendor": "fortinet",
+    "product": "FortiPAM",
+    "version": "unknown",
+    "cvss": 8.1,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-54658",
+    "vendor": "fortinet",
+    "product": "FortiDLP",
+    "version": "unknown",
+    "cvss": 7.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-64446",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-46373",
+    "vendor": "fortinet",
+    "product": "FortiClientWindows",
+    "version": "unknown",
+    "cvss": 7.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-47761",
+    "vendor": "fortinet",
+    "product": "FortiClientWindows",
+    "version": "unknown",
+    "cvss": 7.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-53843",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-58034",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-58413",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss": 7.5,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-58692",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-53949",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-53679",
+    "vendor": "fortinet",
+    "product": "FortiSandbox",
+    "version": ">=5.0.0,<=5.0.2",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-59719",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-60024",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-59718",
+    "vendor": "fortinet",
+    "product": "FortiOS",
+    "version": "unknown",
+    "cvss": 9.8,
+    "exploit": "yes",
+    "risk": "CRITICAL"
+  },
+  {
+    "cve": "CVE-2025-64447",
+    "vendor": "fortinet",
+    "product": "FortiWeb",
+    "version": "unknown",
+    "cvss": 8.1,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-64153",
+    "vendor": "fortinet",
+    "product": "FortiExtender",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-64156",
+    "vendor": "fortinet",
+    "product": "FortiVoice",
+    "version": "unknown",
+    "cvss": 7.2,
+    "exploit": "no",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2024-54780",
+    "vendor": "pfsense",
+    "product": "pfsense",
+    "version": "unknown",
+    "cvss": 8.8,
+    "exploit": "yes",
+    "risk": "HIGH"
+  },
+  {
+    "cve": "CVE-2025-12490",
+    "vendor": "pfsense",
+    "product": "pfsense",
+    "version": "unknown",
+    "cvss": 0.0,
+    "exploit": "yes",
+    "risk": "LOW"
+  }
+]
